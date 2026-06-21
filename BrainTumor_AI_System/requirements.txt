@@ -1,0 +1,20 @@
+
+# Deep Learning
+torch>=1.12
+torchvision>=0.13
+timm>=0.6.12
+efficientnet-pytorch>=0.7.1
+
+# Medical Imaging
+nibabel>=5.1.0
+numpy>=1.22
+
+# Image Processing
+Pillow>=9.0
+
+# nnU-Net v2
+nnunetv2
+
+# Utilities
+scikit-image>=0.19
+scipy>=1.8
